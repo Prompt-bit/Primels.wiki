@@ -1,1 +1,1 @@
-# `Django Portal`
+# Django
